@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">PayU3DSSDKSampleApp</string>
+    <string name="app_name">MFASampleApp</string>
     <string name="action_settings">Settings</string>
     <!-- Strings used for fragments for navigation -->
     <string name="first_fragment_label">First Fragment</string>
@@ -19,7 +19,10 @@
     <string name="user_cred">User Credentials</string>
     <string name="decouple_flow">Decouple Flow</string>
     <string name="openWebView">Open WebView</string>
-
+    <string name="partner_webhook_success">Partner Webhook Success</string>
+    <string name="partner_webhook_failure">Partner Webhook Failure</string>
+    <string name="pg">PG</string>
+    <string name="bankcode">Bank Code</string>
 
     <string name="btn_bg_hint">Background Color(Ex: #000000)</string>
 

@@ -6,13 +6,13 @@ plugins {
 
 
 android {
-    compileSdk 33
+    compileSdk 35
     namespace 'com.payu.payu3dssdksampleapp'
     android.buildFeatures.buildConfig true
     defaultConfig {
         applicationId "com.payu.payu3dssdksampleapp"
         minSdk 21
-        targetSdk 33
+        targetSdk 35
         versionCode 1
         versionName "1.0"
 
@@ -42,8 +42,11 @@ android {
 }
 
 configurations.all {
+    exclude group : 'androidx.transition', module: 'transition'
     resolutionStrategy {
         force("in.payu:payuanalytics:1.5.3")
+        force ('com.nimbusds:nimbus-jose-jwt:7.4')
+
     }
 }
 
@@ -54,5 +57,7 @@ dependencies {
     androidTestImplementation 'androidx.test.ext:junit:1.1.4'
     androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.0'
     implementation 'androidx.cardview:cardview:1.0.0'
-    implementation 'in.payu:threeds-sdk:1.1.1-SNAPSHOT'
+    implementation 'in.payu:threeds-sdk:1.1.1.2-SNAPSHOT'
+    implementation 'com.squareup.retrofit2:retrofit:2.6.0'
+    implementation 'com.squareup.retrofit2:converter-gson:2.6.0'
 }
